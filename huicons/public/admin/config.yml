@@ -1,0 +1,18 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "public/uploads"
+public_folder: "/uploads"
+
+collections:
+  - name: "illustrations"
+    label: "Иллюстрации"
+    folder: "content/illustrations"
+    create: true
+    slug: "{{slug}}"
+    format: "json"
+    fields:
+      - { name: "title", label: "Название", widget: "string" }
+      - { name: "category", label: "Категория", widget: "string" }
+      - { name: "image", label: "Картинка", widget: "image" }
